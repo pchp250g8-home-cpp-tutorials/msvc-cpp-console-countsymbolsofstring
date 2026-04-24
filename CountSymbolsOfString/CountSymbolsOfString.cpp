@@ -23,7 +23,7 @@ int main(int argc, char* argv[])
             << c << " times\r\n";
     }
     std::cin.get();
-    return 9;
+    return 0;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
